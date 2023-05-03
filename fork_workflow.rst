@@ -3,7 +3,7 @@
 Workflow with GitHub forks
 ==========================
 
-The recommended workflow for NorESM code contributions is based on using a
+The recommended workflow for NorESM code contributions is based on using
 `personal fork repositories
 <https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks>`_
 of the main NorESM repository in GitHub, which is then cloned to a location were

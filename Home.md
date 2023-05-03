@@ -7,7 +7,7 @@ The documentation covers using the model as well as making changes and contribut
 ## NorESM model development:
 This section contains the workflows for anyone who is developing NorESM -- that is, making any change to the NorESM code, build method, input files, testing, or configuration. It is likely to apply to any component of NorESM that does not have its own workflow.
 ### How to notify the NorESM community of a problem or bug, or to ask for a new feature
-Before reporting a problem or asking for a new feature, please check the relevant [issues page](issues_pages.rst) to see if has already been reported.
+Before reporting a problem or asking for a new feature, please check the relevant [issues page](issues_pages) to see if has already been reported.
 
 * [How to make/store revisions to your personal CAM repository (GitHub fork)](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 * [How to submit code changes to be included in ESCOMP/CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-submit-code-changes-to-be-included-in-escompcam)

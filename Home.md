@@ -1,11 +1,14 @@
-## CAM documentation
-* [CAM Documentation](https://ncar.github.io/CAM/doc/build/html/index.html)
-* [Atmosphere Model Working Group (AMWG)](https://www.cesm.ucar.edu/working-groups/atmosphere/)
-* [CAM Testing](https://github.com/ESCOMP/CAM/wiki/CAM-Testing)
+This Wiki is dedicated to helping NorESM model developers make changes to the model or its components and contribute those changes back to this organization (NorESMhub).
+This documentation is also intended to help all model users feel comfortable with the git skills needed to work with the model (along with making changes). If anything is missing, incorrect, or unclear, please get in touch by [opening an issue on the NorESM-docs GitHub site](https://github.com/NorESMhub/NorESM-docs/issues)
 
-## ESCOMP/CAM code development:
-This section contains the workflows for anyone who is developing CAM -- that is, making any change to the CAM code, build method, or configuration.
-* [How to notify NCAR of a problem or bug in CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-notify-ncar-of-a-problem-or-bug-in-cam)
+## [NorESM documentation](https://noresm-docs.readthedocs.io/en/noresm2)
+The documentation covers using the model as well as making changes and contributing them back to NorESMhub. This wiki contains the same information as the documentation
+
+## NorESM model development:
+This section contains the workflows for anyone who is developing NorESM -- that is, making any change to the NorESM code, build method, input files, testing, or configuration. It is likely to apply to any component of NorESM that does not have its own workflow.
+### How to notify the NorESM community of a problem or bug, or to ask for a new feature
+Before reporting a problem or asking for a new feature, please check the relevant [issues page](issues_pages.md) to see if has already been reported.
+
 * [How to make/store revisions to your personal CAM repository (GitHub fork)](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-makestore-revisions-to-your-personal-cam-repository-github-fork)
 * [How to submit code changes to be included in ESCOMP/CAM](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub#how-to-submit-code-changes-to-be-included-in-escompcam)
 * [How to remove old or unused branches](https://github.com/ESCOMP/Cam/wiki/CAM-Development-Workflow-in-GitHub#how-to-remove-old-or-unused-branches)
